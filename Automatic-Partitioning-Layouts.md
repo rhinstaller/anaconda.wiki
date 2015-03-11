@@ -6,6 +6,8 @@
     On each disk that has free space, create a single LVM PV and grow it
     as large as possible.
 
+    Create a single VG using all of the newly-allocated PVs.
+
     Create LVs for root, swap and, depending on VG size, home as follows:
 
     * root is growable up to 50 GiB
