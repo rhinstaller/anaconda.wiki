@@ -1,4 +1,4 @@
-# Available Automatic Partitioning Layouts
+
 * LVM
 
     * 500 MiB /boot with the product's default fstype (ext4 on Fedora)
